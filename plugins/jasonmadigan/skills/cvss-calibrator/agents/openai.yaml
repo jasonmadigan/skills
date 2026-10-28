@@ -1,0 +1,4 @@
+interface:
+  display_name: "CVSS Calibrator"
+  short_description: "Calibrate defensible CVSS vectors and severity"
+  default_prompt: "Use $cvss-calibrator to challenge and score this vulnerability's CVSS metrics."
