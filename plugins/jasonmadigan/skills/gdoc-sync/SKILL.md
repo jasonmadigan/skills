@@ -7,10 +7,10 @@ description: Sync a local markdown file to/from one tab of a Google Doc using ex
 
 One tab of a Google Doc mirrors one local markdown file. Edits are computed block by block (paragraph, list item, table) with exact indices read from the Docs API, so untouched text, and the comments anchored to it, are never rewritten.
 
-The work is done by the bundled helper, not by hand-built `find_and_replace` calls:
+The work is done by the bundled helper, `scripts/gdoc_sync.py` in this skill's directory, not by hand-built `find_and_replace` calls:
 
 ```
-uv run ~/.claude/skills/gdoc-sync/scripts/gdoc_sync.py --email <google email> <command> ...
+uv run "${CLAUDE_SKILL_DIR}/scripts/gdoc_sync.py" --email <google email> <command> ...
 ```
 
 Commands: `tabs`, `dump`, `render`, `push`, `pull`, `base`, `lists`.
